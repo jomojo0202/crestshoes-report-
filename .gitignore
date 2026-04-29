@@ -1,0 +1,13 @@
+# Never commit credentials or raw data
+*.env
+.env
+data/
+*.json
+fetch_data.py
+build_dashboard.py
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
