@@ -3,8 +3,8 @@
 .env
 data/
 *.json
-fetch_data.py
-build_dashboard.py
+*.py
+*.mhtml
 
 # OS / editor noise
 .DS_Store
